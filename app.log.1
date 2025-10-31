@@ -1,0 +1,189 @@
+oct 14, 2025 4:18:19 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 14, 2025 4:18:19 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_user
+oct 14, 2025 4:18:19 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_user
+oct 14, 2025 4:18:19 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Login Successful. User: admin_user, Role: ADMIN
+oct 14, 2025 4:21:16 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 14, 2025 4:21:16 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_user
+oct 14, 2025 4:21:16 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_user
+oct 14, 2025 4:21:16 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Login Successful. User: admin_user, Role: ADMIN
+oct 14, 2025 4:22:00 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 14, 2025 4:22:00 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: sd
+oct 14, 2025 4:22:00 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/sd
+oct 14, 2025 4:22:00 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Login Failed: User not found: sd
+oct 14, 2025 4:22:02 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Login UI Error: Invalid Credentials
+com.codeup.booknova.exception.AuthenticationException: Credenciales inválidas. Por favor, verifique el usuario y contraseña.
+	at com.codeup.booknova.service.UserServiceImpl.login(UserServiceImpl.java:37)
+	at com.codeup.booknova.ui.LoginController.showLogin(LoginController.java:44)
+	at com.codeup.booknova.Booknova.main(Booknova.java:17)
+
+oct 14, 2025 4:34:37 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 14, 2025 4:34:37 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_user
+oct 14, 2025 4:34:37 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_user
+oct 14, 2025 4:34:37 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Login Successful. User: admin_user, Role: ADMIN
+oct 14, 2025 4:34:56 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SYSTEM: User admin_user logged out.
+oct 14, 2025 4:55:07 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 14, 2025 4:55:07 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_user
+oct 14, 2025 4:55:07 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_user
+oct 14, 2025 4:55:08 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Login Successful. User: admin_user, Role: ADMIN
+oct 14, 2025 4:55:45 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /api/books -> Registering book: piratas del caribe
+oct 14, 2025 4:55:45 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error searching book by ISBN: piratas del caribe
+java.sql.SQLSyntaxErrorException: Unknown column 'available_stock' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.BookDAOImpl.findByIsbn(BookDAOImpl.java:54)
+	at com.codeup.booknova.service.BookServiceImpl.registerBook(BookServiceImpl.java:30)
+	at com.codeup.booknova.ui.BookController.showCreateBookDialog(BookController.java:86)
+	at com.codeup.booknova.ui.BookController.showBookMenu(BookController.java:44)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:60)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:52)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 14, 2025 4:55:47 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Error en BookController
+java.sql.SQLSyntaxErrorException: Unknown column 'available_stock' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.BookDAOImpl.findByIsbn(BookDAOImpl.java:54)
+	at com.codeup.booknova.service.BookServiceImpl.registerBook(BookServiceImpl.java:30)
+	at com.codeup.booknova.ui.BookController.showCreateBookDialog(BookController.java:86)
+	at com.codeup.booknova.ui.BookController.showBookMenu(BookController.java:44)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:60)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:52)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 14, 2025 4:55:56 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [GET]: /api/books?q= -> Searching books
+oct 14, 2025 4:55:56 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [GET]: /api/books -> Listing all books
+oct 14, 2025 4:55:56 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error listing all books
+java.sql.SQLSyntaxErrorException: Unknown column 'available_stock' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.StatementImpl.executeQuery(StatementImpl.java:1200)
+	at com.codeup.booknova.dao.BookDAOImpl.findAll(BookDAOImpl.java:102)
+	at com.codeup.booknova.service.BookServiceImpl.findAll(BookServiceImpl.java:48)
+	at com.codeup.booknova.service.BookServiceImpl.search(BookServiceImpl.java:56)
+	at com.codeup.booknova.ui.BookController.showListBooksDialog(BookController.java:111)
+	at com.codeup.booknova.ui.BookController.showBookMenu(BookController.java:47)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:60)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:52)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 14, 2025 4:55:57 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Error en BookController
+java.sql.SQLSyntaxErrorException: Unknown column 'available_stock' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.StatementImpl.executeQuery(StatementImpl.java:1200)
+	at com.codeup.booknova.dao.BookDAOImpl.findAll(BookDAOImpl.java:102)
+	at com.codeup.booknova.service.BookServiceImpl.findAll(BookServiceImpl.java:48)
+	at com.codeup.booknova.service.BookServiceImpl.search(BookServiceImpl.java:56)
+	at com.codeup.booknova.ui.BookController.showListBooksDialog(BookController.java:111)
+	at com.codeup.booknova.ui.BookController.showBookMenu(BookController.java:47)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:60)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:52)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 14, 2025 4:56:20 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /api/books -> Registering book: 2
+oct 14, 2025 4:56:20 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error searching book by ISBN: 2
+java.sql.SQLSyntaxErrorException: Unknown column 'available_stock' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.BookDAOImpl.findByIsbn(BookDAOImpl.java:54)
+	at com.codeup.booknova.service.BookServiceImpl.registerBook(BookServiceImpl.java:30)
+	at com.codeup.booknova.ui.BookController.showCreateBookDialog(BookController.java:86)
+	at com.codeup.booknova.ui.BookController.showBookMenu(BookController.java:44)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:60)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:52)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 14, 2025 4:56:21 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Error en BookController
+java.sql.SQLSyntaxErrorException: Unknown column 'available_stock' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.BookDAOImpl.findByIsbn(BookDAOImpl.java:54)
+	at com.codeup.booknova.service.BookServiceImpl.registerBook(BookServiceImpl.java:30)
+	at com.codeup.booknova.ui.BookController.showCreateBookDialog(BookController.java:86)
+	at com.codeup.booknova.ui.BookController.showBookMenu(BookController.java:44)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:60)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:52)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 14, 2025 4:56:53 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /api/books -> Registering book: 2
+oct 14, 2025 4:56:53 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error searching book by ISBN: 2
+java.sql.SQLSyntaxErrorException: Unknown column 'available_stock' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.BookDAOImpl.findByIsbn(BookDAOImpl.java:54)
+	at com.codeup.booknova.service.BookServiceImpl.registerBook(BookServiceImpl.java:30)
+	at com.codeup.booknova.ui.BookController.showCreateBookDialog(BookController.java:86)
+	at com.codeup.booknova.ui.BookController.showBookMenu(BookController.java:44)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:60)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:52)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 14, 2025 4:56:57 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Error en BookController
+java.sql.SQLSyntaxErrorException: Unknown column 'available_stock' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.BookDAOImpl.findByIsbn(BookDAOImpl.java:54)
+	at com.codeup.booknova.service.BookServiceImpl.registerBook(BookServiceImpl.java:30)
+	at com.codeup.booknova.ui.BookController.showCreateBookDialog(BookController.java:86)
+	at com.codeup.booknova.ui.BookController.showBookMenu(BookController.java:44)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:60)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:52)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 14, 2025 4:57:18 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SYSTEM: User admin_user logged out.
+oct 14, 2025 4:58:36 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 14, 2025 4:58:36 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_user
+oct 14, 2025 4:58:36 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_user
+oct 14, 2025 4:58:36 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Login Successful. User: admin_user, Role: ADMIN

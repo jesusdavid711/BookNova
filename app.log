@@ -1,0 +1,168 @@
+oct 14, 2025 4:04:46 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 14, 2025 4:04:46 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_123
+oct 14, 2025 4:04:46 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_123
+oct 14, 2025 4:04:46 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Login Failed: User not found: admin_123
+oct 15, 2025 5:26:59 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 15, 2025 5:26:59 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_user
+oct 15, 2025 5:26:59 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_user
+oct 15, 2025 5:26:59 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Login Successful. User: admin_user, Role: ADMIN
+oct 15, 2025 5:27:44 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error searching partners: h
+java.sql.SQLSyntaxErrorException: Unknown column 'identification_number' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.PartnerDAOImpl.search(PartnerDAOImpl.java:218)
+	at com.codeup.booknova.service.PartnerServiceImpl.search(PartnerServiceImpl.java:93)
+	at com.codeup.booknova.ui.PartnerController.showListPartnersDialog(PartnerController.java:182)
+	at com.codeup.booknova.ui.PartnerController.showPartnerMenu(PartnerController.java:49)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:84)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:66)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 15, 2025 5:27:45 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error in PartnerController
+java.sql.SQLSyntaxErrorException: Unknown column 'identification_number' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.PartnerDAOImpl.search(PartnerDAOImpl.java:218)
+	at com.codeup.booknova.service.PartnerServiceImpl.search(PartnerServiceImpl.java:93)
+	at com.codeup.booknova.ui.PartnerController.showListPartnersDialog(PartnerController.java:182)
+	at com.codeup.booknova.ui.PartnerController.showPartnerMenu(PartnerController.java:49)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:84)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:66)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 15, 2025 5:28:11 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Service: Attempting to register partner with ID: 1
+oct 15, 2025 5:28:11 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error searching partner by ID Number: 1
+java.sql.SQLSyntaxErrorException: Unknown column 'identification_number' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.PartnerDAOImpl.findByIdentificationNumber(PartnerDAOImpl.java:167)
+	at com.codeup.booknova.service.PartnerServiceImpl.registerPartner(PartnerServiceImpl.java:31)
+	at com.codeup.booknova.ui.PartnerController.showCreatePartnerDialog(PartnerController.java:101)
+	at com.codeup.booknova.ui.PartnerController.showPartnerMenu(PartnerController.java:46)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:84)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:66)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 15, 2025 5:28:13 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error in PartnerController
+java.sql.SQLSyntaxErrorException: Unknown column 'identification_number' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.codeup.booknova.dao.PartnerDAOImpl.findByIdentificationNumber(PartnerDAOImpl.java:167)
+	at com.codeup.booknova.service.PartnerServiceImpl.registerPartner(PartnerServiceImpl.java:31)
+	at com.codeup.booknova.ui.PartnerController.showCreatePartnerDialog(PartnerController.java:101)
+	at com.codeup.booknova.ui.PartnerController.showPartnerMenu(PartnerController.java:46)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:84)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:66)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 15, 2025 5:28:16 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error listing all active partners
+java.sql.SQLSyntaxErrorException: Unknown column 'identification_number' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.StatementImpl.executeQuery(StatementImpl.java:1200)
+	at com.codeup.booknova.dao.PartnerDAOImpl.findAll(PartnerDAOImpl.java:187)
+	at com.codeup.booknova.dao.PartnerDAOImpl.search(PartnerDAOImpl.java:206)
+	at com.codeup.booknova.service.PartnerServiceImpl.search(PartnerServiceImpl.java:93)
+	at com.codeup.booknova.ui.PartnerController.showListPartnersDialog(PartnerController.java:182)
+	at com.codeup.booknova.ui.PartnerController.showPartnerMenu(PartnerController.java:49)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:84)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:66)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 15, 2025 5:28:18 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: DB Error in PartnerController
+java.sql.SQLSyntaxErrorException: Unknown column 'identification_number' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.StatementImpl.executeQuery(StatementImpl.java:1200)
+	at com.codeup.booknova.dao.PartnerDAOImpl.findAll(PartnerDAOImpl.java:187)
+	at com.codeup.booknova.dao.PartnerDAOImpl.search(PartnerDAOImpl.java:206)
+	at com.codeup.booknova.service.PartnerServiceImpl.search(PartnerServiceImpl.java:93)
+	at com.codeup.booknova.ui.PartnerController.showListPartnersDialog(PartnerController.java:182)
+	at com.codeup.booknova.ui.PartnerController.showPartnerMenu(PartnerController.java:49)
+	at com.codeup.booknova.ui.MainMenuController.handleMenuSelection(MainMenuController.java:84)
+	at com.codeup.booknova.ui.MainMenuController.showMenu(MainMenuController.java:66)
+	at com.codeup.booknova.Booknova.main(Booknova.java:23)
+
+oct 15, 2025 5:28:26 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SYSTEM: User admin_user logged out.
+oct 21, 2025 3:04:07 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 21, 2025 3:04:07 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: jesus
+oct 21, 2025 3:04:07 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/jesus
+oct 21, 2025 3:04:08 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Login Failed: User not found: jesus
+oct 21, 2025 3:04:10 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Login UI Error: Invalid Credentials
+com.codeup.booknova.exception.AuthenticationException: Invalid credentials. Please verify username and password.
+	at com.codeup.booknova.service.UserServiceImpl.login(UserServiceImpl.java:36)
+	at com.codeup.booknova.ui.LoginController.showLogin(LoginController.java:44)
+	at com.codeup.booknova.Booknova.main(Booknova.java:18)
+
+oct 21, 2025 3:06:13 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 21, 2025 3:06:13 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_user
+oct 21, 2025 3:06:13 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_user
+oct 21, 2025 3:06:13 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Login Successful. User: admin_user, Role: ADMIN
+oct 21, 2025 3:18:21 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 21, 2025 3:18:21 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: doctor goku 
+oct 21, 2025 3:18:21 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/doctor goku 
+oct 21, 2025 3:18:21 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Login Failed: User not found: doctor goku 
+oct 21, 2025 3:18:24 P. M. com.codeup.booknova.util.LoggerManager logSevere
+GRAVE: Login UI Error: Invalid Credentials
+com.codeup.booknova.exception.AuthenticationException: Invalid credentials. Please verify username and password.
+	at com.codeup.booknova.service.UserServiceImpl.login(UserServiceImpl.java:36)
+	at com.codeup.booknova.ui.LoginController.showLogin(LoginController.java:44)
+	at com.codeup.booknova.Booknova.main(Booknova.java:18)
+
+oct 21, 2025 3:19:23 P. M. com.codeup.booknova.util.LoggerManager <clinit>
+INFORMACIÓN: System Initialized and Logger Configured.
+oct 21, 2025 3:19:23 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /auth/login -> Attempting login for user: admin_user
+oct 21, 2025 3:19:23 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [GET]: /api/users/admin_user
+oct 21, 2025 3:19:23 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Login Successful. User: admin_user, Role: ADMIN
+oct 21, 2025 3:23:06 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [POST]: /api/books -> Registering book: 12
+oct 21, 2025 3:23:06 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: DAO [POST]: /api/books -> Creating book: 12
+oct 21, 2025 3:23:06 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: Book Registered Successfully: ID 3
+oct 21, 2025 3:23:48 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [GET]: /api/books?q= -> Searching books
+oct 21, 2025 3:24:17 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SERVICE [GET]: /api/books?q= -> Searching books
+oct 21, 2025 7:48:10 P. M. com.codeup.booknova.util.LoggerManager logInfo
+INFORMACIÓN: SYSTEM: User admin_user logged out.
